@@ -1,3 +1,15 @@
+---
+title: Retina AI - RP Diagnostic
+emoji: 👁️
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+sdk_version: "1.54.0"
+python_version: "3.11"
+app_file: app.py
+pinned: false
+---
+
 # Enhanced Retinal Diagnostic System v2.0
 
 **Production-Ready Medical AI for Retinitis Pigmentosa Detection**
